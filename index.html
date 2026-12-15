@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Louis Lu’s Fall 2026 web design portfolio at NYU. Explore Fellowship Atlas, SaveEarth, and a personal website from the first weeks of class.">
+  <meta name="theme-color" content="#faf9f2">
+  <title>Louis Lu — Web Design Portfolio</title>
+  <link rel="icon" href="images/smile.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to projects</a>
+  <header class="wrap masthead">
+    <a class="wordmark" href="#top" aria-label="Louis Lu, home">
+      <img src="images/smile.svg" width="38" height="38" alt="">Louis Lu
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="contact-link" href="#contact">Contact
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span>Web design portfolio <b>/</b> Fall 2026</p>
+        <h1 id="intro-title">Hi, I’m <span>Louis<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 21Q119-6 296 7L275 17Q137 9 12 30Z"/></svg></span>.</h1>
+        <p class="lede">I’m a Liberal Studies student at NYU in New York City. These are three websites I built for my web design class.</p>
+        <a class="primary" href="#work">Explore my work
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4 13l8 8 8-8"/></svg>
+        </a>
+      </div>
+      <img class="computer" src="images/desktop.svg" width="610" height="462" alt="A smiling yellow desktop computer with a pixelated pointer, a keyboard, and a wired mouse.">
+    </section>
+
+    <!-- Direct links open each project. The notes explain one design decision. -->
+    <section id="work" class="wrap work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected work <sup>(03)</sup></h2>
+        <div class="switcher" role="group" aria-label="Project layout" hidden>
+          <button type="button" data-view="grid" aria-label="Grid view" title="Grid view" aria-pressed="true" aria-controls="projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/><rect x="2" y="14" width="8" height="8" rx="1"/><rect x="14" y="14" width="8" height="8" rx="1"/></svg>
+          </button>
+          <button type="button" data-view="list" aria-label="List view" title="List view" aria-pressed="false" aria-controls="projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20M2 12h20M2 20h20" fill="none" stroke="currentColor" stroke-width="2.7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="projects" class="projects">
+        <article class="project">
+          <a class="project-link" href="https://i6.cims.nyu.edu/~yl13646/jquery/">
+            <div class="cover"><img src="images/atlas.webp" width="1224" height="1096" alt="A golden path winding from a hobbit door to the mountains."></div>
+            <h3>Fellowship Atlas <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+          </a>
+          <div class="project-info">
+            <p class="meta">Figma <b>/</b> CSS Grid <b>/</b> jQuery</p>
+            <p>A field guide to the Shire, Rivendell, and Mordor. Flip through the landscapes and open a field note at each stop.</p>
+            <details>
+              <summary>Design notes</summary>
+              <p>Where am I in the story? That’s the question I wanted the guide to answer. I kept the three stops in travel order on every screen, then added a gallery so readers could compare the landscapes in one place.</p>
+              <p class="related"><a href="https://i6.cims.nyu.edu/~yl13646/lotr%20landing%20page/">Figma layouts ↗</a><a href="https://i6.cims.nyu.edu/~yl13646/interest/">First version ↗</a></p>
+            </details>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-link" href="https://i6.cims.nyu.edu/~yl13646/cause/">
+            <div class="cover"><img src="images/ocean.jpg" width="738" height="387" alt="A plastic bottle floating in front of a whale shark."></div>
+            <h3>SaveEarth <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+          </a>
+          <div class="project-info">
+            <p class="meta">Bootstrap <b>/</b> HTML <b>/</b> CSS</p>
+            <p>An environmental guide that traces how wildfire smoke, air pollution, and plastic waste reach people and wildlife.</p>
+            <details>
+              <summary>Design notes</summary>
+              <p>The photograph of a bottle beside a whale shark makes the scale of plastic pollution feel immediate. I used the same image in the carousel and on the ocean card so visitors can follow that topic straight to the learning page.</p>
+              <p class="related"><a href="https://i6.cims.nyu.edu/~yl13646/cause/learn.html#ocean">Read about ocean pollution ↗</a></p>
+            </details>
+          </div>
+        </article>
+        <article class="project">
+          <a class="project-link" href="https://i6.cims.nyu.edu/~yl13646/personal/">
+            <div class="cover"><img src="images/tennis.svg" width="660" height="440" alt="A yellow ball and tennis racket on a lilac court."></div>
+            <h3>Personal site <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+          </a>
+          <div class="project-info">
+            <p class="meta">HTML <b>/</b> CSS</p>
+            <p>My first three-page site at NYU, with a short résumé and a look at the games, movies, and sports I enjoy.</p>
+            <details>
+              <summary>Design notes</summary>
+              <p>I gave Home, About, and Contact the same amount of space in the navigation. They stack beside the text on a laptop and sit in one row above it on a phone. That leaves room for the résumé without squeezing the text.</p>
+              <p class="related"><a href="https://i6.cims.nyu.edu/~yl13646/personal/about.html">See the résumé layout ↗</a></p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div>
+        <p>I’m Louis Lu, a sophomore at NYU. When I’m away from my laptop, I like playing tennis and watching movies that give me something to think about on the walk home.</p>
+        <p>One design problem I worked on this semester was how to tell the same story on two very different screens. In Fellowship Atlas, the three landscapes fit side by side on my laptop. On my phone, I get to see the journey one stop at a time.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-row">
+        <h2>Get in touch.</h2>
+        <div class="address">
+          <a href="mailto:yl13646@nyu.edu">yl13646@nyu.edu</a>
+          <button class="copy" type="button" hidden aria-label="Copy email address" title="Copy email address">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg>
+          </button>
+          <span id="copy-status" role="status"></span>
+        </div>
+      </div>
+      <div class="colophon">
+        <span>© 2026 Louis Lu</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
