@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440">
+  <title>A tennis racket and ball on a lilac court</title>
+  <defs>
+    <pattern id="net" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 14V0H14" fill="none" stroke="#282531" stroke-width="3"/>
+    </pattern>
+    <pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#212028"/>
+    </pattern>
+    <clipPath id="ball"><circle r="62"/></clipPath>
+  </defs>
+  <path fill="#b8a5f7" d="M0 0h660v440H0z"/>
+  <path fill="#9b84dc" d="M0 0h660v61L0 340z"/>
+  <path fill="none" stroke="#f6f1ff" stroke-width="10" d="M-20 349L680 53M60-18l507 484M564-8l121 114"/>
+  <g transform="translate(382 166) rotate(42)" stroke="#171717" stroke-linejoin="round">
+    <path d="M-92 72Q-18 167-17 238H17Q18 165 92 72L62 86Q14 172 0 191Q-17 165-61 85Z" fill="#fcfaef" stroke-width="7"/>
+    <ellipse cx="5" cy="6" rx="113" ry="143" fill="#171717" stroke-width="5"/>
+    <ellipse rx="113" ry="143" stroke-width="6" fill="#f9f4dc"/>
+    <ellipse rx="96" ry="125" fill="#bba9ff" stroke-width="5"/>
+    <ellipse rx="96" ry="125" fill="url(#net)" stroke="none"/>
+    <path fill="none" stroke="#ed5f28" stroke-width="8" d="M-98-47Q-75-132 0-133Q78-132 98-47"/>
+    <rect width="40" height="205" x="-20" y="221" rx="7" fill="#25232b" stroke-width="6"/>
+    <path stroke="#686470" stroke-width="4" d="M-17 245l34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12m-34 33 34-12"/>
+    <path fill="#ed5f28" stroke-width="4" d="M-22 214h44v18h-44z"/>
+  </g>
+  <g transform="translate(146 153) rotate(-28)">
+    <circle cx="-2" cy="14" r="63" fill="url(#shade)"/>
+    <circle r="62" fill="#e9f861"/>
+    <g clip-path="url(#ball)">
+      <path d="M-63-7Q0 88 55-26L70 61H-65Z" fill="#bcc933"/>
+      <path d="M-73-46C-7-41-15 53-81 46M68-46C3-41 9 53 78 46" stroke="#fffef0" stroke-width="8" fill="none"/>
+    </g>
+    <circle r="62" stroke="#171717" stroke-width="5" fill="none"/>
+  </g>
+  <path d="M540 242q5 40 34 44-29 5-34 44-6-39-34-44 28-4 34-44ZM220 40q2 20 18 24-16 2-18 24-4-22-19-24 15-4 19-24Z" fill="#fffdf3" stroke="#171717" stroke-width="4" stroke-linejoin="round"/>
+</svg>
